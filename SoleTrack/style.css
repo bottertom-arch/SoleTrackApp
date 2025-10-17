@@ -1,0 +1,195 @@
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", Roboto, sans-serif;
+  background: #f8f9fb;
+  color: #111;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* --- HEADER --- */
+.app-header {
+  text-align: center;
+  padding: 16px 12px;
+  background: linear-gradient(135deg, #f7f9fc, #e9eef5);
+  border-bottom: 1px solid #ddd;
+  border-radius: 0 0 18px 18px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.app-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.add-shoe-bar {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.add-shoe-bar input[type="text"] {
+  flex: 1;
+  min-width: 150px;
+  max-width: 60%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+.add-shoe-bar input[type="color"] {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.add-shoe-bar button {
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-shoe-bar button:hover {
+  background: #005fa3;
+}
+
+/* --- MAIN --- */
+main {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+h2 {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 20px;
+}
+
+/* --- SHOE CARD --- */
+.shoe-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  padding: 14px 12px;
+  margin-top: 10px;
+  transition: transform 0.1s ease;
+}
+
+.shoe-card:hover {
+  transform: scale(1.01);
+}
+
+.shoe-card.retired {
+  opacity: 0.6;
+}
+
+.shoe-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.color-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+.progress-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 10px;
+}
+
+.button-group {
+  display: flex;
+  gap: 4px;
+}
+
+.button-group button {
+  background: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 0.8em;
+}
+
+.add-distance-box {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.add-distance-box input {
+  flex: 1;
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.9em;
+}
+
+.add-distance-box .save-btn {
+  background: #28a745;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.add-distance-box .cancel-btn {
+  background: #aaa;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+/* --- UNDO BUTTON --- */
+.undo-bar {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+.undo-bar.hidden {
+  display: none;
+}
+
+#undoBtn {
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 54px;
+  height: 54px;
+  font-size: 1.4rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}

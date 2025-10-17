@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#0077cc" />
+  <title>SoleTrack 👟</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="app-title">👟 SoleTrack</h1>
+    <div class="add-shoe-bar">
+      <input type="text" id="shoeName" placeholder="Enter shoe name" />
+      <input type="color" id="shoeColor" title="Choose colour" />
+      <button id="addShoeBtn">Add</button>
+    </div>
+  </header>
+
+  <main>
+    <h2>Active Shoes</h2>
+    <div id="shoeList"></div>
+
+    <h2>Retired Shoes</h2>
+    <div id="retiredList"></div>
+
+    <div id="undoBar" class="undo-bar hidden">
+      <button id="undoBtn">↩️</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
